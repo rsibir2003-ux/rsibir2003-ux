@@ -1,6 +1,6 @@
 
 <!-- PROFILE HEADER -->
-<h1 align="center">Hi 👋, I'm Sibi Raj</h1>
+<h1 align="center">Hi , I'm SIBI R</h1>
 <h3 align="center">AI & Machine Learning Student | Developer | Tech Enthusiast</h3>
 
 <p align="center">
